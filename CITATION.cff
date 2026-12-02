@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "CAMII: Computational Assessment of Musical Interaction in clinical Improvisation"
 abstract: "CAMII is a framework for the computational assessment of musical interaction in clinical improvisations. It extracts musical features from MIDI recordings of client and therapist using the Music Therapy Toolbox (MTTB) and applies supervised machine learning to classify and analyse interaction on a micro level."
 type: software
+doi: 10.5281/zenodo.20338644
 authors:
   - family-names: Vobig
     given-names: Bastian
