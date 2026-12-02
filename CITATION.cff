@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CAMII: Computational Assessment of Musical Interaction in clinical Improvisation"
+abstract: "CAMII is a framework for the computational assessment of musical interaction in clinical improvisations. It extracts musical features from MIDI recordings of client and therapist using the Music Therapy Toolbox (MTTB) and applies supervised machine learning to classify and analyse interaction on a micro level."
+type: software
+authors:
+  - family-names: Vobig
+    given-names: Bastian
+    affiliation: "Nuremberg University of Music"
+    orcid: "https://orcid.org/0009-0009-5015-6146"
+version: 1.0.0
+date-released: 2026-09-16
+license: GPL-3.0-only
+repository-code: "https://github.com/bvobig/CAMII"
+keywords:
+  - music therapy
+  - music analysis
+  - musical interaction
+  - assessment
+  - supervised machine learning
+  - microanalysis
