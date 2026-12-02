@@ -8,8 +8,8 @@ authors:
     given-names: Bastian
     affiliation: "Nuremberg University of Music"
     orcid: "https://orcid.org/0009-0009-5015-6146"
-version: 1.0.0
-date-released: 2026-09-16
+version: 1.0.1
+date-released: 2026-12-02
 license: GPL-3.0-only
 repository-code: "https://github.com/bvobig/CAMII"
 keywords:
